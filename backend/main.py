@@ -39,7 +39,7 @@ def get_conn():
 
 @app.get("/")
 def root():
-    return {"message":"Call log API. See /docs for the API, /calls for the data.")
+    return {"message":"Call log API. See /docs for the API, /calls for the data."}
 
 @app.get("/health")
 def health():
