@@ -37,6 +37,9 @@ class Call(CallIn):  # what we send back
 def get_conn():
     return psycopg.connect(DATABASE_URL, row_factory=dict_row)
 
+@app.get("/")
+def root():
+    return {"message":"Call log API. See /docs for the API, /calls for the data.")
 
 @app.get("/health")
 def health():
