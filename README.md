@@ -68,7 +68,11 @@ Response (`201 Created`):
 ```
 .
 ├── backend/
-│   ├── main.py          # the API: /health, GET /calls, POST /calls
+│   ├── main.py          # creates the app, CORS, /health; plugs in the routes
+│   ├── routes/calls.py  # GET /calls, POST /calls
+│   ├── schemas.py       # CallIn (data in) and Call (data out)
+│   ├── db.py            # database connection
+│   ├── config.py        # reads settings from .env
 │   ├── check_db.py      # quick script to test the database connection
 │   ├── pyproject.toml   # Python dependencies (uv)
 │   └── uv.lock          # exact locked versions
